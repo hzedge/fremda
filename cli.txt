@@ -1,0 +1,7 @@
+# make:
+cmake -S . -B build
+cmake --build build -j
+
+./build/app/example_workflow_demo
+./build/app/example_farm_demo
+
